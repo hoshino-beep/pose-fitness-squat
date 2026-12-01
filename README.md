@@ -51,4 +51,3 @@ py -3.13 -m venv .venv
 ## 来源与许可
 
 项目包含 Ultralytics YOLOv8 源码与预训练权重。Ultralytics 将 YOLOv8 源码和模型列在 AGPL-3.0 许可体系下；本仓库根目录的 `LICENSE` 提供许可全文，`source` 中保留上游声明。公开分发和修改时，请遵守该许可并核对上游说明：[Ultralytics 许可说明](https://www.ultralytics.com/license)。
-
